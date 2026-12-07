@@ -137,7 +137,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # -----------------------------------------------------------------------------
 
 blog_name: Mini Blog by Mini Sad # blog_name will be displayed in your blog page
-blog_description: Don't know yet what to talk about, probably everything that can't fit in /proects.
+blog_description: Don't know yet what to talk about, probably everything that can't fit in /projects.
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
