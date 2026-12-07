@@ -9,14 +9,14 @@ services:
     # and fill the args values with the output of the commands on the right
     # build:
     #   args:
-    GROUPID: 1000 # id -g
-    GROUPNAME: mini_sad # id -gn
-    USERID: 1000 # id -u
-    USERNAME: mini_sad # echo $USER
+    # GROUPID: # id -g
+    # GROUPNAME: # id -gn
+    # USERID: # id -u
+    # USERNAME: # echo $USER
     ports:
       - 8080:8080
       - 35729:35729
     volumes:
-      - .:/srv/jekyll
+      - .:/srv/jekyll:Z # added for fedora SELinux
     environment:
       - JEKYLL_ENV=development
