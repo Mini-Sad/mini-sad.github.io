@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://mini-sad.github.io/self/sitemap.xml
+Sitemap: https://mini-sad.github.io/sitemap.xml
